@@ -23,7 +23,7 @@ My research centers on multimodal AI and computer vision, including human pose e
 Checks LLM-proposed network management actions against explicit contracts at runtime, making LLM-based systems safer and more trustworthy.
 
 **MultiPose: Unified Full-Body Multimodal Fusion via xLSTM-Based Lightweight Temporal Modeling**<br>
-<sub>IEEE VCIP 2026 · Singapore · Dec. 13–16, 2026<!-- status:vcip2026 --> · To appear<!-- /status --></sub><br>
+<sub>IEEE VCIP 2026 · Singapore · Dec. 13–16, 2026<!-- status:vcip2026 --> · Presenting now<!-- /status --></sub><br>
 Unified full-body multimodal fusion with lightweight xLSTM-based temporal modeling.
 
 **AK-SLR: Attention-Guided Keypoint-Based Multimodal Sign Language Recognition**<br>
