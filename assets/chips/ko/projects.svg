@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="32" viewBox="0 0 198 32" role="img" aria-label="연구 과제">
+<style>
+  .ic { animation: float 2.8s ease-in-out infinite; animation-delay: -1.0s; }
+  .pulse { stroke-dasharray: 10 1000; stroke-dashoffset: 14; animation: flow 3.6s linear infinite; animation-delay: -1.4s; }
+  .node { animation: blink 3.6s ease-in-out infinite; animation-delay: -1.4s; }
+  @keyframes float { 0%, 100% { transform: translateY(1.2px); } 50% { transform: translateY(-1.6px); } }
+  @keyframes flow { from { stroke-dashoffset: 14; } 60%, to { stroke-dashoffset: -80; } }
+  @keyframes blink { 0%, 30%, 100% { opacity: 0.55; } 62% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .ic, .node { animation: none; } .pulse { display: none; } }
+</style>
+<g fill="none" stroke="#2563eb" stroke-linecap="round" stroke-linejoin="round">
+<path d="M114 16H142L150 24H186" stroke-opacity="0.35" stroke-width="1.5"/>
+<path class="pulse" d="M114 16H142L150 24H186" stroke-opacity="0.9" stroke-width="2.2"/>
+<circle class="node" cx="190" cy="24" r="3.6" stroke-width="1.8"/>
+</g>
+<rect width="114" height="32" rx="16" fill="#2563eb" fill-opacity="0.12"/>
+<g class="ic"><svg x="16" y="8" width="16" height="16" viewBox="0 0 448 512"><path fill="#2563eb" d="M288 0H160 128C110.3 0 96 14.3 96 32s14.3 32 32 32V196.8c0 11.8-3.3 23.5-9.5 33.5L10.3 406.2C3.6 417.2 0 429.7 0 442.6C0 480.9 31.1 512 69.4 512H378.6c38.3 0 69.4-31.1 69.4-69.4c0-12.8-3.6-25.4-10.3-36.4L329.5 230.4c-6.2-10.1-9.5-21.7-9.5-33.5V64c17.7 0 32-14.3 32-32s-14.3-32-32-32H288zM192 196.8V64h64V196.8c0 23.7 6.6 46.9 19 67.1L309.5 320h-171L173 263.9c12.4-20.2 19-43.4 19-67.1z"/></svg></g>
+<text x="40" y="21" fill="#2563eb" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif" font-size="14" font-weight="650" textLength="56" lengthAdjust="spacingAndGlyphs">연구 과제</text>
+</svg>

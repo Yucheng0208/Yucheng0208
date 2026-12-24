@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-label="亮点">
+<style>
+  .pulse { stroke-dasharray: 14 1000; stroke-dashoffset: 18; animation: flow 5s linear infinite; }
+  .node { animation: blink 3.6s ease-in-out infinite; }
+  @keyframes flow { from { stroke-dashoffset: 18; } 65%, to { stroke-dashoffset: var(--end); } }
+  @keyframes blink { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .pulse { display: none; } .node { animation: none; } }
+</style>
+<defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0047cf"/><stop offset="1" stop-color="#006fea"/></linearGradient></defs>
+<g fill="none" stroke="#4493f8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M128 28H984M188 28L202 42H358M690 28L704 14H870" stroke-opacity="0.35" stroke-width="1.6"/>
+<path class="pulse" d="M128 28H984" stroke-opacity="0.9" stroke-width="2.4" style="--end:-860;animation-duration:12.3s;animation-delay:-0.0s"/>
+<path class="pulse" d="M188 28L202 42H358" stroke-opacity="0.9" stroke-width="2.4" style="--end:-180;animation-duration:4.5s;animation-delay:-1.9s"/>
+<path class="pulse" d="M690 28L704 14H870" stroke-opacity="0.9" stroke-width="2.4" style="--end:-190;animation-duration:4.5s;animation-delay:-3.8s"/>
+</g>
+<g fill="#0d1117" stroke="#4493f8" stroke-width="2"><circle class="node" cx="984" cy="28" r="4.5" style="animation-delay:-0.0s"/><circle class="node" cx="358" cy="42" r="4.5" style="animation-delay:-0.9s"/><circle class="node" cx="870" cy="14" r="4.5" style="animation-delay:-1.8s"/></g>
+<rect x="0" y="5" width="128" height="46" rx="23" fill="url(#c)"/>
+<svg x="22" y="18" width="20" height="20" viewBox="0 0 576 512"><path fill="#ffffff" d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/></svg>
+<text x="54" y="36" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700">亮点</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76" role="img" aria-label="www.yucheng208.net">
+<style>
+  .pulse { stroke-dasharray: 14 1000; stroke-dashoffset: 18; animation: flow 5s linear infinite; }
+  .node { animation: blink 3.6s ease-in-out infinite; }
+  @keyframes flow { from { stroke-dashoffset: 18; } 65%, to { stroke-dashoffset: var(--end); } }
+  @keyframes blink { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .pulse { display: none; } .node { animation: none; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0047cf">
+      <animate attributeName="stop-color" values="#0047cf;#1d5be0;#0047cf" dur="12s" repeatCount="indefinite"/>
+    </stop>
+    <stop offset="1" stop-color="#006fea">
+      <animate attributeName="stop-color" values="#006fea;#2f8af5;#006fea" dur="12s" repeatCount="indefinite"/>
+    </stop>
+  </linearGradient>
+  <clipPath id="round"><rect width="1000" height="76" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+<rect width="1000" height="76" fill="url(#bg)"/>
+<!-- circuit -->
+<g class="circuit" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 18H190L204 30H300M0 38H96L108 48H214M0 58H250L262 50H330M1000 18H810L796 30H700M1000 38H904L892 48H786M1000 58H750L738 50H670" stroke-opacity="0.25" stroke-width="1.6"/>
+  <path class="pulse" d="M0 18H190L204 30H300" stroke-opacity="0.95" stroke-width="2.4" style="--end:-308;animation-duration:10.0s;animation-delay:-0.0s"/>
+  <path class="pulse" d="M0 38H96L108 48H214" stroke-opacity="0.95" stroke-width="2.4" style="--end:-222;animation-duration:7.4s;animation-delay:-1.7s"/>
+  <path class="pulse" d="M0 58H250L262 50H330" stroke-opacity="0.95" stroke-width="2.4" style="--end:-336;animation-duration:10.9s;animation-delay:-3.4s"/>
+  <path class="pulse" d="M1000 18H810L796 30H700" stroke-opacity="0.95" stroke-width="2.4" style="--end:-308;animation-duration:10.0s;animation-delay:-5.1s"/>
+  <path class="pulse" d="M1000 38H904L892 48H786" stroke-opacity="0.95" stroke-width="2.4" style="--end:-222;animation-duration:7.4s;animation-delay:-0.8s"/>
+  <path class="pulse" d="M1000 58H750L738 50H670" stroke-opacity="0.95" stroke-width="2.4" style="--end:-336;animation-duration:10.9s;animation-delay:-2.5s"/>
+</g>
+<g fill="#1d5be0" stroke="#ffffff" stroke-width="2">
+  <circle class="node" cx="300" cy="30" r="4.5" style="animation-delay:-0.0s"/>
+  <circle class="node" cx="214" cy="48" r="4.5" style="animation-delay:-0.8s"/>
+  <circle class="node" cx="330" cy="50" r="4.5" style="animation-delay:-1.6s"/>
+  <circle class="node" cx="700" cy="30" r="4.5" style="animation-delay:-2.4s"/>
+  <circle class="node" cx="786" cy="48" r="4.5" style="animation-delay:-3.2s"/>
+  <circle class="node" cx="670" cy="50" r="4.5" style="animation-delay:-0.4s"/>
+</g>
+<!-- /circuit -->
+</g>
+<text x="500" y="44" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="18" font-weight="600" fill-opacity="0.95">www.yucheng208.net</text>
+</svg>

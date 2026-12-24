@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="24" viewBox="0 0 111 24" role="img" aria-label="전체 연구 실적">
+<style>
+  .arrow { animation: nudge 1.6s ease-in-out infinite; }
+  @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+  @media (prefers-reduced-motion: reduce) { .arrow { animation: none; } }
+</style>
+<text x="1" y="16.5" fill="#2563eb" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif" font-size="13" font-weight="600" textLength="77" lengthAdjust="spacingAndGlyphs">전체 연구 실적</text>
+<path class="arrow" d="M86 12H100M95 7L100 12L95 17" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

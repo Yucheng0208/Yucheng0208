@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-label="대표 연구">
+<style>
+  .pulse { stroke-dasharray: 14 1000; stroke-dashoffset: 18; animation: flow 5s linear infinite; }
+  .node { animation: blink 3.6s ease-in-out infinite; }
+  @keyframes flow { from { stroke-dashoffset: 18; } 65%, to { stroke-dashoffset: var(--end); } }
+  @keyframes blink { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .pulse { display: none; } .node { animation: none; } }
+</style>
+<defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0047cf"/><stop offset="1" stop-color="#006fea"/></linearGradient></defs>
+<g fill="none" stroke="#4493f8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170 28H984M230 28L244 42H400M690 28L704 14H870" stroke-opacity="0.35" stroke-width="1.6"/>
+<path class="pulse" d="M170 28H984" stroke-opacity="0.9" stroke-width="2.4" style="--end:-818;animation-duration:11.7s;animation-delay:-0.0s"/>
+<path class="pulse" d="M230 28L244 42H400" stroke-opacity="0.9" stroke-width="2.4" style="--end:-180;animation-duration:4.5s;animation-delay:-1.9s"/>
+<path class="pulse" d="M690 28L704 14H870" stroke-opacity="0.9" stroke-width="2.4" style="--end:-190;animation-duration:4.5s;animation-delay:-3.8s"/>
+</g>
+<g fill="#0d1117" stroke="#4493f8" stroke-width="2"><circle class="node" cx="984" cy="28" r="4.5" style="animation-delay:-0.0s"/><circle class="node" cx="400" cy="42" r="4.5" style="animation-delay:-0.9s"/><circle class="node" cx="870" cy="14" r="4.5" style="animation-delay:-1.8s"/></g>
+<rect x="0" y="5" width="170" height="46" rx="23" fill="url(#c)"/>
+<svg x="22" y="18" width="20" height="20" viewBox="0 0 512 512"><path fill="#ffffff" d="M160 32c0-17.7 14.3-32 32-32h32c17.7 0 32 14.3 32 32c17.7 0 32 14.3 32 32V288c0 17.7-14.3 32-32 32c0 17.7-14.3 32-32 32H192c-17.7 0-32-14.3-32-32c-17.7 0-32-14.3-32-32V64c0-17.7 14.3-32 32-32zM32 448H320c70.7 0 128-57.3 128-128s-57.3-128-128-128V128c106 0 192 86 192 192c0 49.2-18.5 94-48.9 128H480c17.7 0 32 14.3 32 32s-14.3 32-32 32H320 32c-17.7 0-32-14.3-32-32s14.3-32 32-32zm80-64H304c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16z"/></svg>
+<text x="54" y="36" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif" font-size="22" font-weight="700">대표 연구</text>
+</svg>

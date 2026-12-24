@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img" aria-label="소개">
+<style>
+  .pulse { stroke-dasharray: 14 1000; stroke-dashoffset: 18; animation: flow 5s linear infinite; }
+  .node { animation: blink 3.6s ease-in-out infinite; }
+  @keyframes flow { from { stroke-dashoffset: 18; } 65%, to { stroke-dashoffset: var(--end); } }
+  @keyframes blink { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .pulse { display: none; } .node { animation: none; } }
+</style>
+<defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0047cf"/><stop offset="1" stop-color="#006fea"/></linearGradient></defs>
+<g fill="none" stroke="#2563eb" stroke-linecap="round" stroke-linejoin="round">
+<path d="M124 28H984M184 28L198 42H354M690 28L704 14H870" stroke-opacity="0.35" stroke-width="1.6"/>
+<path class="pulse" d="M124 28H984" stroke-opacity="0.9" stroke-width="2.4" style="--end:-864;animation-duration:12.3s;animation-delay:-0.0s"/>
+<path class="pulse" d="M184 28L198 42H354" stroke-opacity="0.9" stroke-width="2.4" style="--end:-180;animation-duration:4.5s;animation-delay:-1.9s"/>
+<path class="pulse" d="M690 28L704 14H870" stroke-opacity="0.9" stroke-width="2.4" style="--end:-190;animation-duration:4.5s;animation-delay:-3.8s"/>
+</g>
+<g fill="#ffffff" stroke="#2563eb" stroke-width="2"><circle class="node" cx="984" cy="28" r="4.5" style="animation-delay:-0.0s"/><circle class="node" cx="354" cy="42" r="4.5" style="animation-delay:-0.9s"/><circle class="node" cx="870" cy="14" r="4.5" style="animation-delay:-1.8s"/></g>
+<rect x="0" y="5" width="124" height="46" rx="23" fill="url(#c)"/>
+<svg x="22" y="18" width="20" height="20" viewBox="0 0 448 512"><path fill="#ffffff" d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"/></svg>
+<text x="54" y="36" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif" font-size="22" font-weight="700">소개</text>
+</svg>

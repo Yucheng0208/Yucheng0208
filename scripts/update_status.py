@@ -10,16 +10,19 @@ import re
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-FILES = {"en": "README.md", "zh-TW": "README.zh-TW.md", "ja": "README.ja.md"}
+FILES = {"en": "README.md", "zh-TW": "README.zh-TW.md", "ja": "README.ja.md",
+         "zh-CN": "README.zh-CN.md", "ko": "README.ko.md"}
 
 # phase -> label per language; an empty label hides the status after the event
 EVENTS = {
     "vcip2026": dict(
         start=dt.date(2026, 12, 13),
         end=dt.date(2026, 12, 16),
-        before={"en": "To appear", "zh-TW": "即將發表", "ja": "発表予定"},
-        during={"en": "Presenting now", "zh-TW": "發表中", "ja": "発表中"},
-        after={"en": "", "zh-TW": "", "ja": ""},
+        before={"en": "To appear", "zh-TW": "即將發表", "ja": "発表予定",
+                "zh-CN": "即将发表", "ko": "발표 예정"},
+        during={"en": "Presenting now", "zh-TW": "發表中", "ja": "発表中",
+                "zh-CN": "发表中", "ko": "발표 중"},
+        after={"en": "", "zh-TW": "", "ja": "", "zh-CN": "", "ko": ""},
     ),
 }
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="24" viewBox="0 0 125 24" role="img" aria-label="完整演讲与媒体">
+<style>
+  .arrow { animation: nudge 1.6s ease-in-out infinite; }
+  @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+  @media (prefers-reduced-motion: reduce) { .arrow { animation: none; } }
+</style>
+<text x="1" y="16.5" fill="#2563eb" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'PingFang SC','Noto Sans SC','Microsoft YaHei',sans-serif" font-size="13" font-weight="600" textLength="91" lengthAdjust="spacingAndGlyphs">完整演讲与媒体</text>
+<path class="arrow" d="M100 12H114M109 7L114 12L109 17" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="24" viewBox="0 0 112 24" role="img" aria-label="完整教學經歷">
+<style>
+  .arrow { animation: nudge 1.6s ease-in-out infinite; }
+  @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+  @media (prefers-reduced-motion: reduce) { .arrow { animation: none; } }
+</style>
+<text x="1" y="16.5" fill="#4493f8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'PingFang TC','Hiragino Sans','Noto Sans TC','Noto Sans JP','Microsoft JhengHei',sans-serif" font-size="13" font-weight="600" textLength="78" lengthAdjust="spacingAndGlyphs">完整教學經歷</text>
+<path class="arrow" d="M87 12H101M96 7L101 12L96 17" fill="none" stroke="#4493f8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
