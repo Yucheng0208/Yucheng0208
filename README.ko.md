@@ -85,5 +85,5 @@ xLSTM 기반 경량 시계열 모델링을 활용한 전신 멀티모달 융합.
 <a href="https://hackmd.io/@Yucheng208"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/ko/hackmd-dark.svg"><img src="assets/badges/ko/hackmd.svg" height="38" alt="HackMD"></picture></a>
 <a href="https://linktr.ee/ryan.02.08"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/ko/linktree-dark.svg"><img src="assets/badges/ko/linktree.svg" height="38" alt="Linktree"></picture></a>
 </p>
-<a href="https://www.yucheng208.net"><img src="assets/footer.svg" width="100%" alt="www.yucheng208.net"></a>
+<a href="https://www.yucheng208.net"><img src="assets/footer.svg" width="100%" alt="https://www.yucheng208.net"></a>
 </div>

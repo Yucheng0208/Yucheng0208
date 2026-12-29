@@ -85,5 +85,5 @@
 <a href="https://hackmd.io/@Yucheng208"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/zh-CN/hackmd-dark.svg"><img src="assets/badges/zh-CN/hackmd.svg" height="38" alt="HackMD"></picture></a>
 <a href="https://linktr.ee/ryan.02.08"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/zh-CN/linktree-dark.svg"><img src="assets/badges/zh-CN/linktree.svg" height="38" alt="Linktree"></picture></a>
 </p>
-<a href="https://www.yucheng208.net"><img src="assets/footer.svg" width="100%" alt="www.yucheng208.net"></a>
+<a href="https://www.yucheng208.net"><img src="assets/footer.svg" width="100%" alt="https://www.yucheng208.net"></a>
 </div>
